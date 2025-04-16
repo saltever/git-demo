@@ -16,4 +16,4 @@ hello yanghh  hello git
 hello yanghh  hello git
 hello yanghh  hello git  master test
 hello yanghh  hello git hot fix test
->>>>>>> hot-fix
+0
